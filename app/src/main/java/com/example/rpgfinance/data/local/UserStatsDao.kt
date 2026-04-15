@@ -4,7 +4,6 @@ import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
-import androidx.room.Update
 import com.example.rpgfinance.data.model.UserStats
 import kotlinx.coroutines.flow.Flow
 
@@ -15,7 +14,4 @@ interface UserStatsDao {
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertUserStats(userStats: UserStats)
-
-    @Update
-    suspend fun updateUserStats(userStats: UserStats)
 }
