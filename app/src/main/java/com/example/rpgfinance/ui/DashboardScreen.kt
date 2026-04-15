@@ -214,7 +214,7 @@ fun AddTransactionDialog(
             Button(
                 onClick = {
                     val parsedAmount = amount.toDoubleOrNull()
-                    if (parsedAmount != null && description.isNotBlank()) {
+                    if (parsedAmount != null && parsedAmount > 0 && description.isNotBlank()) {
                         onConfirm(
                             parsedAmount,
                             description,
